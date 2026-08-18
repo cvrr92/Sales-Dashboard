@@ -1,0 +1,58 @@
+/* Custom scrollbars for dashboard views */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(156, 163, 175, 0.3);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(156, 163, 175, 0.5);
+}
+
+/* Custom Chart containers to maintain aspect ratio and prevent overflow */
+.chart-container {
+    position: relative;
+    width: 100% !important;
+    height: 280px !important;
+}
+
+/* Transition properties for smooth light/dark switching */
+.theme-transition {
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, fill 0.3s ease;
+}
+
+/* Active buttons in periods selector */
+.period-btn {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom table hover effect styling */
+tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+tbody tr:hover {
+    background-color: rgba(243, 244, 246, 0.6);
+}
+
+.dark tbody tr:hover {
+    background-color: rgba(55, 65, 81, 0.4);
+}
+
+/* Animations for new alerts or updates */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
